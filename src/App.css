@@ -1,0 +1,527 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-header {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.App-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.App-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.App-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  max-width: 900px;
+}
+
+.card h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.card h3 {
+  color: #555;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  text-align: left;
+}
+/* Roommate Management */
+.roommate-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.roommate-item {
+  display: flex;
+  align-items: center;
+  background: #f0f4f8;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  gap: 0.5rem;
+}
+
+.add-roommate {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.add-roommate input {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.add-roommate button {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.add-roommate button:hover {
+  background: #5a6fd8;
+}
+
+/* Item Form */
+.item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.item-form input[type="number"] {
+  width: 200px;
+  margin-bottom: 0;
+  font-size: 1.1rem;
+}
+
+.tax-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.tax-checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+}
+
+.tax-checkbox input[type="checkbox"] {
+  margin: 0;
+  width: auto;
+  height: auto;
+}
+
+.tax-info {
+  background: #ddd6fe;
+  color: #5b21b6;
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.splits-section {
+  margin-bottom: 1.5rem;
+}
+
+.splits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.split-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.roommate-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 120px;
+}
+
+.roommate-checkbox input[type="checkbox"] {
+  margin: 0;
+  width: auto;
+  height: auto;
+}
+
+.roommate-checkbox label {
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  margin: 0;
+}
+
+.split-item input[type="number"] {
+  width: 80px;
+  margin-bottom: 0;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: white;
+  border: 2px solid #e1e5e9;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.split-item input[type="number"]:focus {
+  outline: none;
+  border-color: #667eea;
+  background: white;
+}
+
+.split-item input[type="number"]:disabled {
+  background: #f3f4f6;
+  color: #9ca3af;
+  border-color: #d1d5db;
+  cursor: not-allowed;
+}
+
+.add-item-btn {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  width: 100%;
+}
+
+.add-item-btn:hover {
+  background: #059669;
+}
+
+.init-splits-btn {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background 0.2s ease;
+}
+
+.init-splits-btn:hover {
+  background: #2563eb;
+}
+/* Bill Items */
+.items-list {
+  margin-bottom: 1.5rem;
+}
+
+.bill-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  background: #fafafa;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+}
+
+.item-name {
+  font-weight: 600;
+  color: #374151;
+}
+
+.item-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #059669;
+}
+
+.item-splits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0 1rem;
+}
+
+.split-tag {
+  background: #ddd6fe;
+  color: #5b21b6;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.non-grocery-tag {
+  background: #fecaca;
+  color: #dc2626;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-left: 0.5rem;
+}
+
+.remove-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.remove-btn:hover {
+  background: #dc2626;
+}
+
+.bill-total {
+  text-align: right;
+  font-size: 1.3rem;
+  color: #374151;
+  margin-bottom: 1.5rem;
+  padding-top: 1rem;
+  border-top: 2px solid #e5e7eb;
+}
+
+.bill-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.report-btn {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+  transition: background 0.2s ease;
+}
+
+.report-btn:hover {
+  background: #5a6fd8;
+}
+
+.recalculate-btn {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+  transition: background 0.2s ease;
+}
+
+.recalculate-btn:hover {
+  background: #d97706;
+}
+
+.cancel-btn {
+  background: #6b7280;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  flex: 1;
+  transition: background 0.2s ease;
+}
+
+.cancel-btn:hover {
+  background: #4b5563;
+}
+/* Report Styles */
+.report-card {
+  max-width: 900px;
+}
+
+.report-summary {
+  margin-bottom: 2rem;
+}
+
+.total-amount {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f0f9ff;
+  border-radius: 8px;
+}
+
+.total-amount h3 {
+  color: #0369a1;
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.individual-amounts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.roommate-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+}
+
+.roommate-name {
+  font-weight: 600;
+  color: #374151;
+}
+
+.amount {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #059669;
+}
+
+.report-details {
+  margin-bottom: 2rem;
+}
+
+.report-item {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.item-breakdown {
+  margin-left: 1rem;
+}
+
+.breakdown-line {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.25rem 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.report-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.report-actions button {
+  flex: 1;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.report-actions button:first-child {
+  background: #667eea;
+  color: white;
+}
+
+.report-actions button:first-child:hover {
+  background: #5a6fd8;
+}
+/* Input Styles */
+input {
+  padding: 12px 16px;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .App-main {
+    padding: 1rem;
+  }
+  
+  .item-form {
+    flex-direction: column;
+  }
+  
+  .splits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .bill-actions,
+  .report-actions {
+    flex-direction: column;
+  }
+  
+  .individual-amounts {
+    grid-template-columns: 1fr;
+  }
+}
